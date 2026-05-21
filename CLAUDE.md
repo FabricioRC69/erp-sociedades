@@ -37,7 +37,7 @@ The file is organized into clearly separated sections (marked with `───` A
 
 ```js
 db = {
-  usuarios: [],              // user accounts
+  usuarios: [],              // user accountsasdasd
   sociedades: [],            // societies/companies
   usuarios_sociedades: [],   // user↔society relationships with role
   datos: {
